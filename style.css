@@ -1,0 +1,62 @@
+body{
+font-family:  arial, Helvetica, sans-serif;
+background-color: #CDACAC;
+color:222222;
+margin: 0;
+}
+header{
+    background-color: #3d3bf3;
+    color: white;
+    padding: 24px;
+    text-align: center;
+}
+
+.objetivos {
+
+background-color: white;
+border: 1px solid #dddddd;
+border-radius: 12px;
+padding: 20px;
+margin: 20px auto;
+max-width: 600px;
+
+
+}
+a {
+    color: #3d3bf3;
+}
+a:hover {
+    color: #ff6b00;
+}
+.card {
+
+background-color: white;
+border: 1px solid #dddddd;
+border-radius: 12px;
+padding: 20px;
+margin: 20px auto;
+max-width: 600px;
+
+
+}
+.formações {
+
+background-color: white;
+border: 1px solid #dddddd;
+border-radius: 12px;
+padding: 20px;
+margin: 20px auto;
+max-width: 600px;
+
+
+}
+.img{
+    background-color: white;
+border: 1px solid #dddddd;
+border-radius: 12px;
+padding: 20px;
+margin: 20px auto;
+max-width: 600px;
+text-align: center;
+
+}
