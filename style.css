@@ -60,3 +60,18 @@ max-width: 600px;
 text-align: center;
 
 }
+label,
+input{
+    display : block;
+    margin-bottom: 8px;
+}
+button{
+    background-color: #3d3bf3;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 10 px 16px;
+    cursor: pointer;
+    
+
+}
